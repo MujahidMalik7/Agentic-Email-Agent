@@ -1,0 +1,89 @@
+Company Overview
+-----------------
+TechNova Solutions is a software-as-a-service (SaaS) company founded in 2018, headquartered in Lahore, Pakistan. We specialize in providing AI-powered business automation tools for small and medium-sized enterprises (SMEs). Our mission is to help businesses streamline their operations, reduce manual work, and grow faster using cutting-edge technology.
+
+Products and Services
+----------------------
+1. TechNova CRM - A smart customer relationship management system with AI-driven lead scoring, automated follow-ups, and sales pipeline tracking.
+2. TechNova Helpdesk - An intelligent support ticket system with automated responses, priority classification, and multi-channel support (email, chat, phone).
+3. TechNova Analytics - A business intelligence dashboard that provides real-time insights into sales, customer behavior, and team performance.
+4. TechNova Automator - A no-code workflow automation tool that connects your existing apps and automates repetitive tasks.
+
+Pricing Plans
+--------------
+Starter Plan - Rs. 9,000/month ($30)
+- Up to 5 users
+- Access to TechNova CRM and Helpdesk
+- 10GB storage
+- Email support only
+- Best for freelancers and very small teams
+
+Growth Plan - Rs. 24,000/month ($80)
+- Up to 20 users
+- Access to all 4 products
+- 50GB storage
+- Email and chat support
+- Basic analytics and reporting
+- Best for growing small businesses
+
+Professional Plan - Rs 45,000 /month ($150)
+- Up to 50 users
+- Access to all 4 products
+- 200GB storage
+- Priority email, chat, and phone support
+- Advanced analytics and custom reports
+- API access for custom integrations
+- Best for established businesses
+
+Enterprise Plan - Custom Pricing
+- Unlimited users
+- Dedicated account manager
+- Custom integrations and onboarding
+- 99.9% uptime SLA
+- 24/7 premium support
+- On-premise deployment option available
+- Contact our sales team for a custom quote
+
+Free Trial
+-----------
+All plans come with a 14-day free trial. No credit card required. You can upgrade, downgrade, or cancel at any time during or after the trial period.
+
+Support Policy
+---------------
+TechNova Solutions offers the following support channels depending on your plan:
+- Email Support: Available to all plans. Response time within 24 hours on business days.
+- Live Chat Support: Available on Growth plan and above. Response time within 2 hours during business hours (9AM - 6PM PKT, Monday to Friday).
+- Phone Support: Available on Professional and Enterprise plans. Dedicated support line available during business hours.
+- Priority Support: Professional and Enterprise customers are given priority in the support queue with guaranteed response times.
+- Help Center: All customers have access to our online knowledge base at help.technovasolutions.com with 200+ articles and video tutorials.
+
+Refund Policy
+--------------
+TechNova Solutions offers a 30-day money-back guarantee on all paid plans. If you are not satisfied with our product within the first 30 days of your paid subscription, contact our billing team at billing@technovasolutions.com and we will issue a full refund, no questions asked. Refunds are not available after 30 days. Annual plan refunds are prorated based on months remaining.
+
+Billing and Payments
+---------------------
+- We accept all major credit cards (Visa, Mastercard, American Express) and PayPal.
+- Subscriptions are billed monthly or annually. Annual billing comes with a 20% discount.
+- Invoices are sent automatically to your registered email at the start of each billing cycle.
+- For billing issues, duplicate charges, or invoice requests, contact billing@technovasolutions.com.
+- For enterprise and custom invoicing, contact our finance team at finance@technovasolutions.com.
+
+Contact Information
+--------------------
+General Inquiries:    info@technovasolutions.com
+Sales Team:           sales@technovasolutions.com
+Technical Support:    support@technovasolutions.com
+Billing Department:   billing@technovasolutions.com
+Phone:                +92-302-0700-910
+Website:              www.technovasolutions.com
+Help Center:          help.technovasolutions.com
+Office Address:       Green Town, Township Sector A6, Lahore, Punjab, Pakistan
+
+Onboarding and Setup
+---------------------
+Once you subscribe, our onboarding team will reach out within 1 business day to schedule a free setup call. We help you configure your account, import existing data, and train your team on using the platform. Enterprise customers receive a dedicated onboarding manager for the first 90 days.
+
+Integrations
+-------------
+TechNova integrates with popular tools including Gmail, Outlook, Slack, WhatsApp Business, Zapier, Shopify, WooCommerce, QuickBooks, and Google Workspace. Custom integrations are available on the Professional and Enterprise plans via our REST API.

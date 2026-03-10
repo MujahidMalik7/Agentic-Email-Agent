@@ -1,0 +1,16 @@
+From: omar.farooq@logixpk.com
+To: support@technovasolutions.com
+Subject: Dashboard not loading after latest update
+
+Hello Support Team,
+
+I am Omar Farooq, IT Manager at Logix Pakistan. We are on the Professional Plan and have been using TechNova for about a year now.
+
+Since yesterday's update our entire team has been unable to access the analytics dashboard. The page just shows a blank white screen after logging in. We have tried clearing the cache, using different browsers, and restarting our machines but nothing has worked.
+
+This is seriously affecting our daily reporting and we need this fixed urgently. Can you please investigate and let us know what is going on? If needed, please call me directly at +92-321-4456789.
+
+Regards,
+Omar Farooq
+IT Manager, Logix Pakistan
+omar.farooq@logixpk.com
