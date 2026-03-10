@@ -13,7 +13,7 @@ def extract_email(file_path):
         return None
     
 
-email_content = extract_email('emails/email5.txt')
+email_content = extract_email('emails/email2.txt')
 analysis = classify_email(email_content)
 response = None 
 
